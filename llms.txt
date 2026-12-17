@@ -1,0 +1,12 @@
+﻿# 🌸 Musubi · 結び
+> 在交错的时间里，记录生活与代码。
+
+## Key Pages
+- [主页](https://mmitsuha.github.io/)
+- [归档](https://mmitsuha.github.io/archive/)
+- [关于我](https://mmitsuha.github.io/about/)
+
+## Recent Posts
+- [結び，写在第一篇之前](https://mmitsuha.github.io/posts/musubi/): 一个存放代码、晚霞和日常的小站，今天开张。
+- [让樱花慢一点落下](https://mmitsuha.github.io/posts/petals/): 花瓣落得一样快，画面就像下雨。试着让它们错开半拍。
+- [蓝调时刻，等一盏灯亮](https://mmitsuha.github.io/posts/dusk/): 日落之后的十分钟，天空和车窗变成了同一种蓝。

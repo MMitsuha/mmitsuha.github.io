@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://mmitsuha.github.io/</id>
+  <title type="text">🌸 Musubi · 結び</title>
+  <subtitle type="text">在交错的时间里，记录生活与代码</subtitle>
+  <updated>2026-12-17T00:00:00.000Z</updated>
+  <author><name>Mitsuha</name></author>
+  <link rel="alternate" href="https://mmitsuha.github.io/"/>
+  <link rel="self" href="https://mmitsuha.github.io/atom.xml"/>
+  <generator uri="https://github.com/CuteLeaf/Firefly">Firefly v6.17.0</generator>
+    <entry>
+      <id>https://mmitsuha.github.io/posts/musubi/</id>
+      <title type="text">結び，写在第一篇之前</title>
+      <published>2026-12-17T00:00:00.000Z</published>
+      <updated>2026-12-17T00:00:00.000Z</updated>
+      <author><name>Mitsuha</name></author>
+      <link rel="alternate" href="https://mmitsuha.github.io/posts/musubi/"/>
+      <summary type="text">一个存放代码、晚霞和日常的小站，今天开张。</summary>
+      <content type="html"><![CDATA[<section><h2>为什么叫結び<a href="#为什么叫結び"><span>#</span></a></h2><p>写代码时会给变量起名字，写日记时却只留下日期。想把两种记录放在一起，于是给这里取名「結び」。</p><p>有时一张照片比日期更好用。看到那天窗外的云，就想起卡了整个下午的那行代码。</p></section>]]></content>
+    </entry>
+    <entry>
+      <id>https://mmitsuha.github.io/posts/petals/</id>
+      <title type="text">让樱花慢一点落下</title>
+      <published>2026-12-16T00:00:00.000Z</published>
+      <updated>2026-12-16T00:00:00.000Z</updated>
+      <author><name>Mitsuha</name></author>
+      <link rel="alternate" href="https://mmitsuha.github.io/posts/petals/"/>
+      <summary type="text">花瓣落得一样快，画面就像下雨。试着让它们错开半拍。</summary>
+      <content type="html"><![CDATA[<section><h2>从不同的位置出发<a href="#从不同的位置出发"><span>#</span></a></h2><p>给动画设置负延迟，页面打开时花瓣就已经在半空中了。</p><div><figure><figcaption></figcaption><pre><code><div><div><div>1</div></div><div><span><span>.petal</span><span>:nth-child</span></span><span>(</span><span>odd</span><span>)</span><span> { animation-delay: </span><span><span>-3</span><span>s</span></span><span>; }</span></div></div><div><div><div>2</div></div><div><span><span>.petal</span><span>:nth-child</span></span><span>(</span><span>even</span><span>)</span><span> { animation-delay: </span><span><span>-7</span><span>s</span></span><span>; }</span></div></div></code></pre><div><div></div><div></div></div></figure></div><p>再给远处的花瓣多留两秒，前后景就分开了。</p></section>]]></content>
+    </entry>
+    <entry>
+      <id>https://mmitsuha.github.io/posts/dusk/</id>
+      <title type="text">蓝调时刻，等一盏灯亮</title>
+      <published>2026-12-15T00:00:00.000Z</published>
+      <updated>2026-12-15T00:00:00.000Z</updated>
+      <author><name>Mitsuha</name></author>
+      <link rel="alternate" href="https://mmitsuha.github.io/posts/dusk/"/>
+      <summary type="text">日落之后的十分钟，天空和车窗变成了同一种蓝。</summary>
+      <content type="html"><![CDATA[<p>电车经过桥面的时候，窗子里还映着一小块橙色。等它开到对岸，楼下的路灯就亮了。</p>
+<p>本来想拍张照。把手伸进口袋，又觉得这样看着也很好。</p>]]></content>
+    </entry>
+</feed>

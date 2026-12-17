@@ -7,6 +7,10 @@
 - [关于我](https://mmitsuha.github.io/about/)
 
 ## Recent Posts
-- [結び，写在第一篇之前](https://mmitsuha.github.io/posts/musubi/): 一个存放代码、晚霞和日常的小站，今天开张。
-- [让樱花慢一点落下](https://mmitsuha.github.io/posts/petals/): 花瓣落得一样快，画面就像下雨。试着让它们错开半拍。
-- [蓝调时刻，等一盏灯亮](https://mmitsuha.github.io/posts/dusk/): 日落之后的十分钟，天空和车窗变成了同一种蓝。
+- [一个 200 怎么变成了「已接管」？从命令注入到提权的证据复盘](https://mmitsuha.github.io/posts/when-automation-crosses-the-line/)
+- [Transparent proxy using side gateway](https://mmitsuha.github.io/posts/transparent-proxy-using-side-gateway/)
+- [Use github action to auto deploy hexo](https://mmitsuha.github.io/posts/use-github-action-to-auto-deploy-hexo/)
+- [d3kernel-wp](https://mmitsuha.github.io/posts/d3kernel-wp/)
+- [HGame Mini Writeup](https://mmitsuha.github.io/posts/hgame-mini-writeup/)
+- [m0n1t0r Architecture](https://mmitsuha.github.io/posts/m0n1t0r-arch/)
+- [Hello World](https://mmitsuha.github.io/posts/hello-world/)

@@ -4,4 +4,4 @@ Disallow: /archive/?tag=
 Disallow: /archive/?category=
 Disallow: /archive/?uncategorized=
 
-Sitemap: https://mmitsuha.github.io/sitemap-index.xml
+Sitemap: https://blog.ksora.dev/sitemap-index.xml

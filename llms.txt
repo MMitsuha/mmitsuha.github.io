@@ -2,15 +2,15 @@
 > 在交错的时间里，记录生活与代码。
 
 ## Key Pages
-- [主页](https://mmitsuha.github.io/)
-- [归档](https://mmitsuha.github.io/archive/)
-- [关于我](https://mmitsuha.github.io/about/)
+- [主页](https://blog.ksora.dev/)
+- [归档](https://blog.ksora.dev/archive/)
+- [关于我](https://blog.ksora.dev/about/)
 
 ## Recent Posts
-- [一个 200 怎么变成了「已接管」？从命令注入到提权的证据复盘](https://mmitsuha.github.io/posts/when-automation-crosses-the-line/)
-- [Transparent proxy using side gateway](https://mmitsuha.github.io/posts/transparent-proxy-using-side-gateway/)
-- [Use github action to auto deploy hexo](https://mmitsuha.github.io/posts/use-github-action-to-auto-deploy-hexo/)
-- [d3kernel-wp](https://mmitsuha.github.io/posts/d3kernel-wp/)
-- [HGame Mini Writeup](https://mmitsuha.github.io/posts/hgame-mini-writeup/)
-- [m0n1t0r Architecture](https://mmitsuha.github.io/posts/m0n1t0r-arch/)
-- [Hello World](https://mmitsuha.github.io/posts/hello-world/)
+- [一个 200 怎么变成了「已接管」？从命令注入到提权的证据复盘](https://blog.ksora.dev/posts/when-automation-crosses-the-line/)
+- [Transparent proxy using side gateway](https://blog.ksora.dev/posts/transparent-proxy-using-side-gateway/)
+- [Use github action to auto deploy hexo](https://blog.ksora.dev/posts/use-github-action-to-auto-deploy-hexo/)
+- [d3kernel-wp](https://blog.ksora.dev/posts/d3kernel-wp/)
+- [HGame Mini Writeup](https://blog.ksora.dev/posts/hgame-mini-writeup/)
+- [m0n1t0r Architecture](https://blog.ksora.dev/posts/m0n1t0r-arch/)
+- [Hello World](https://blog.ksora.dev/posts/hello-world/)

@@ -7,7 +7,7 @@
 - [关于我](https://blog.ksora.dev/about/)
 
 ## Recent Posts
-- [一个 200 怎么变成了「已接管」？从命令注入到提权的证据复盘](https://blog.ksora.dev/posts/when-automation-crosses-the-line/)
+- [公网 RCE 猎场：漏洞、PoC 与自动化利用管线](https://blog.ksora.dev/posts/when-automation-crosses-the-line/)
 - [Transparent proxy using side gateway](https://blog.ksora.dev/posts/transparent-proxy-using-side-gateway/)
 - [Use github action to auto deploy hexo](https://blog.ksora.dev/posts/use-github-action-to-auto-deploy-hexo/)
 - [d3kernel-wp](https://blog.ksora.dev/posts/d3kernel-wp/)
